@@ -36,6 +36,10 @@
  ],
  "dropped_syntax": [],
  "dropped_unresolved": [],
+ "names_preserved": 340,
+ "names_added": 0,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/pub/domdf_python_tools.json",
  "func_items": {
   "دومديف_باثس_ألحق": "domdf_python_tools.paths.append",
   "دومديف_باثس_احذف": "domdf_python_tools.paths.delete",
